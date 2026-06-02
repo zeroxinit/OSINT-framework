@@ -1,5 +1,4 @@
-# GEOINT-framework
-a ready-made methodology for searching for anything on the Internet
+
 # GEOINT search methodology & Services
 A comprehensive guide on Geospitial Intalligence techniques for open-source analysic.
 
